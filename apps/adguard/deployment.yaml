@@ -37,7 +37,7 @@ spec:
         runAsGroup: 0
       containers:
         - name: adguard
-          image: adguard/adguardhome:v1.0.1 # {"$imagepolicy": "flux-system:adguardhome-image-policy"}
+          image: adguard/adguardhome:v1.0.2 # {"$imagepolicy": "flux-system:adguardhome-image-policy"}
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8053
